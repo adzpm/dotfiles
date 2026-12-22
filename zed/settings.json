@@ -166,6 +166,12 @@
   "completion_menu_item_kind": "symbol",
   // Usages and implementations in a list with a filter, as Show Usages in GoLand.
   "lsp_results_location": "picker",
+  // Put the definition near the top, to see more of its body.
+  "go_to_definition_scroll_strategy": "top",
+  // Always there: it marks errors, Git changes and search results.
+  "scrollbar": {
+    "show": "always",
+  },
   // Go to a file that is already open in another pane instead of opening it twice.
   "reveal_if_open": true,
   // Close the tabs of files deleted on disk.
