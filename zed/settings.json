@@ -62,9 +62,14 @@
     "dock": "left",
     "starts_open": true,
     "default_width": 280,
+    "diagnostic_badges": true,
+    "git_status_indicator": true,
   },
   "git_panel": {
     "dock": "left",
+    "tree_view": true,
+    "file_icons": true,
+    "show_count_badge": true,
   },
   "outline_panel": {
     "dock": "left",
