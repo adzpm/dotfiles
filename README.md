@@ -51,12 +51,12 @@ hand is [golangci-lint](https://golangci-lint.run), version 2, for Go.
 - **Window**: a regular title bar to drag it by, tabs on the left.
 - **Profile**: light and dark colours with the system, 50,000 lines of
   scrollback, Option and Command with the arrows move by word and line.
+- **Font**: Menlo, which comes with macOS.
 - **Bell**: a flash, no sound.
 - **Hotkey window**: a second profile that drops down on a double tap of
   a modifier key.
 
 ```sh
-brew install --cask font-meslo-for-powerlevel10k
 mkdir -p ~/Library/Application\ Support/iTerm2/DynamicProfiles
 cp iterm2/profiles.json ~/Library/Application\ Support/iTerm2/DynamicProfiles/
 ./iterm2/defaults.sh   # with iTerm2 closed, from another terminal
