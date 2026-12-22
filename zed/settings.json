@@ -47,9 +47,9 @@
     "light": "JetBrains New UI Icons (Light)",
     "dark": "JetBrains New UI Icons (Dark)",
   },
-  "ui_font_family": "Inter",
+  "ui_font_family": ".SystemUIFont",
   "ui_font_size": 16,
-  "buffer_font_family": "JetBrains Mono",
+  "buffer_font_family": "Menlo",
   "buffer_font_size": 15,
   "buffer_line_height": { "custom": 1.2 },
 
@@ -87,7 +87,6 @@
     "flexible": true,
     "shell": "system",
     "dock": "bottom",
-    "font_family": "JetBrains Mono",
   },
   "debugger": {
     "dock": "bottom",

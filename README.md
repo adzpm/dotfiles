@@ -36,10 +36,9 @@ cp zed/settings.json ~/.config/zed/settings.json
 - **Languages**: Go templates, Vue, Svelte, Kotlin, Java, Ruby, Docker,
   SQL and a few more.
 
-Zed installs the extensions by itself on the next start. Three things it
-does not bring: the [Inter](https://rsms.me/inter/) and
-[JetBrains Mono](https://www.jetbrains.com/lp/mono/) fonts, and
-[golangci-lint](https://golangci-lint.run), version 2.
+Zed installs the extensions by itself on the next start, and the fonts
+(Menlo and the system one) come with macOS. The one thing to install by
+hand is [golangci-lint](https://golangci-lint.run), version 2, for Go.
 
 ## Feedback
 
