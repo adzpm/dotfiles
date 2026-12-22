@@ -1,0 +1,10 @@
+// Zed keymap, on top of the JetBrains one (base_keymap in settings.json).
+[
+  {
+    // Find in Files in a window, as in JetBrains. Cmd+Alt+F there opens the results in a tab.
+    "context": "Workspace || Pane",
+    "bindings": {
+      "cmd-shift-f": "text_finder::Toggle",
+    },
+  },
+]
