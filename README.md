@@ -49,8 +49,10 @@ hand is [golangci-lint](https://golangci-lint.run), version 2, for Go.
 ## iTerm2
 
 - **Window**: a regular title bar to drag it by, tabs on the left.
-- **Profile**: light and dark colours with the system, 50,000 lines of
-  scrollback, Option and Command with the arrows move by word and line.
+- **Colours**: JetBrains Islands Dark, the dark theme of Zed, day and
+  night.
+- **Profile**: 50,000 lines of scrollback, Option and Command with the
+  arrows move by word and line.
 - **Font**: Menlo, which comes with macOS.
 - **Bell**: a flash, no sound.
 - **Hotkey window**: a second profile that drops down on a double tap of
@@ -67,8 +69,9 @@ have yours.
 
 ## zsh
 
-The prompt is Powerlevel10k, one lean line. Oh My Zsh brings the git
-aliases, suggestions from the history and syntax colours.
+The prompt is Powerlevel10k, one lean line in the colours of the terminal
+theme. Oh My Zsh brings the git aliases, suggestions from the history and
+syntax colours.
 
 ```sh
 brew install powerlevel10k   # after Oh My Zsh itself
