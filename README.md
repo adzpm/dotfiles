@@ -30,7 +30,7 @@ yours, so keep a copy first.
 |---|---|---|
 | [`zed`](zed) | [Zed](https://zed.dev), dressed as a JetBrains IDE | `~/.config/zed/` |
 | [`iterm2`](iterm2) | [iTerm2](https://iterm2.com): profiles and window look | see [below](#iterm2) |
-| [`zsh`](zsh) | zsh with [Oh My Zsh](https://ohmyz.sh) and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) | `~/` |
+| [`zsh`](zsh) | zsh with [Oh My Zsh](https://ohmyz.sh) and a prompt of its own | `~/` |
 
 ## Zed
 
@@ -78,15 +78,23 @@ have yours.
 
 ## zsh
 
-The prompt is Powerlevel10k, one lean line in the colours of the terminal
-theme. Oh My Zsh brings the git aliases, suggestions from the history and
-syntax colours.
+The prompt is one lean line written in `.zshrc`, with no theme to install:
+the path, the state of git, an arrow that turns red after an error, and
+the time of a command longer than three seconds. Its colours are those of
+the terminal theme. Oh My Zsh brings the git aliases, suggestions from the
+history and syntax colours.
+
+```
+~/projects/broom main >1 +2 !1 ?3 >
+```
+
+That is one commit to push, two staged files, one changed and three new.
 
 ```sh
-brew install powerlevel10k   # after Oh My Zsh itself
+# after Oh My Zsh itself
 git clone https://github.com/zsh-users/zsh-autosuggestions ~/.oh-my-zsh/custom/plugins/zsh-autosuggestions
 git clone https://github.com/zsh-users/zsh-syntax-highlighting ~/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting
-cp zsh/.zshrc zsh/.zshenv zsh/.zprofile zsh/.p10k.zsh ~/
+cp zsh/.zshrc zsh/.zshenv zsh/.zprofile ~/
 ```
 
 Some lines are about this Mac only: the Android SDK, Flutter, Go,
