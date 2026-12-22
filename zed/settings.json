@@ -163,10 +163,6 @@
   "reveal_if_open": true,
   // Close the tabs of files deleted on disk.
   "close_on_file_delete": true,
-  // The cursor glides instead of jumping.
-  "cursor_animation": {
-    "enabled": true,
-  },
   // Search ignores case until the query has a capital letter.
   "use_smartcase_search": true,
   // Dim the panes without focus.
