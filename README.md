@@ -38,6 +38,7 @@ yours, so keep a copy first.
   with the system.
 - **Habits**: the JetBrains keymap, panels where IntelliJ keeps them,
   autosave when the focus leaves the file, formatting on every save.
+- **Projects**: several in one window, a tab for each.
 - **Reading**: brackets and indents coloured by depth, highlighting from
   the language server, its actions above the code.
 - **Hints**: call parameters while typing, errors at the end of the
@@ -54,6 +55,12 @@ yours, so keep a copy first.
 Zed installs the extensions by itself on the next start, and the fonts
 (Menlo and the system one) come with macOS. The one thing to install by
 hand is [golangci-lint](https://golangci-lint.run), version 2, for Go.
+
+The project tabs need one macOS setting, then a restart of Zed:
+
+```sh
+defaults write dev.zed.Zed AppleWindowTabbingMode -string always
+```
 
 ## iTerm2
 

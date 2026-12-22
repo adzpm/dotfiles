@@ -107,6 +107,12 @@
     "show_sign_in": false,
   },
 
+  // ── Several projects in one window, a macOS tab for each, as in JetBrains ──
+  // Also needs: defaults write dev.zed.Zed AppleWindowTabbingMode -string always
+  "use_system_window_tabs": true,
+  "default_open_behavior": "new_window",
+  "cli_default_open_behavior": "new_window",
+
   // ── Tabs as in IntelliJ: icons, Git colours, close button always, no preview ──
   "tabs": {
     "file_icons": true,
