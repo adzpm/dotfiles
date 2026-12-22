@@ -141,7 +141,8 @@
   },
   "git": {
     "inline_blame": {
-      "enabled": false,
+      "enabled": true,
+      "delay_ms": 600,
     },
   },
   "minimap": {
