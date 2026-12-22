@@ -646,7 +646,7 @@
       "Send Code When Idle": false,
       "Set Local Environment Vars": 2,
       "Shortcut": "",
-      "Show Mark Indicators": true,
+      "Show Mark Indicators": false,
       "Show Rich Tab Content": true,
       "Silence Bell": true,
       "Subtitle": "",
