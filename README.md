@@ -6,6 +6,7 @@
     <img src=".github/assets/banner-light.svg" width="830" alt="dotfiles: The personal configs I use every day">
   </picture>
   <br>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/adzpm/dotfiles?color=EEEEFB&amp;label=license&amp;labelColor=1A1AC8&amp;style=flat-square" alt="License"></a>
   <a href="zed"><img src="https://img.shields.io/badge/editor-Zed-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="editor: Zed"></a>
 </p>
 
@@ -44,6 +45,10 @@ hand is [golangci-lint](https://golangci-lint.run), version 2, for Go.
 
 Questions and better ideas go to the
 [issues](https://github.com/adzpm/dotfiles/issues).
+
+## License
+
+[MIT](LICENSE)
 
 ---
 
