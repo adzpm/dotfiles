@@ -99,6 +99,7 @@
     "show_branch_name": true,
     "show_branch_status_icon": true,
     "show_onboarding_banner": false,
+    "show_sign_in": false,
   },
 
   // ── Tabs as in IntelliJ: icons, Git colours, close button always, no preview ──
