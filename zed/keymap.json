@@ -7,4 +7,11 @@
       "cmd-shift-f": "text_finder::Toggle",
     },
   },
+  {
+    // Markdown: the editor on the left, the preview on the right.
+    "context": "Editor && extension == md",
+    "bindings": {
+      "cmd-shift-v": "markdown::OpenPreviewToTheSide",
+    },
+  },
 ]
