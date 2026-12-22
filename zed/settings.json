@@ -145,6 +145,25 @@
   "semantic_tokens": "combined",
   // Language server actions above the code (run test, go generate, ...).
   "code_lens": "on",
+  // Call parameters while typing, as Parameter Info in GoLand.
+  "auto_signature_help": true,
+  // Errors at the end of the line, without warnings.
+  "diagnostics": {
+    "inline": {
+      "enabled": true,
+      "max_severity": "error",
+    },
+  },
+  // Search ignores case until the query has a capital letter.
+  "use_smartcase_search": true,
+  // Dim the panes without focus.
+  "active_pane_modifiers": {
+    "inactive_opacity": 0.8,
+  },
+  // Show what can follow the first keys of a shortcut.
+  "which_key": {
+    "enabled": true,
+  },
   "inlay_hints": {
     "enabled": true,
     "show_type_hints": false,
@@ -170,6 +189,14 @@
 
   // ── Autosave as in IntelliJ (on focus change) ──
   "autosave": "on_focus_change",
+  // Format every language on save.
+  "format_on_save": "on",
+
+  // ── No telemetry ──
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
 
   // ── Go: gopls + golangci-lint (linter remarks in the code, as in GoLand) ──
   "lsp": {

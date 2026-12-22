@@ -37,10 +37,13 @@ yours, so keep a copy first.
 - **Look**: JetBrains Islands themes and New UI icons, light and dark
   with the system.
 - **Habits**: the JetBrains keymap, panels where IntelliJ keeps them,
-  autosave when the focus leaves the file.
+  autosave when the focus leaves the file, formatting on every save.
 - **Reading**: brackets and indents coloured by depth, highlighting from
   the language server, its actions above the code.
+- **Hints**: call parameters while typing, errors at the end of the
+  line, the next keys of a shortcut.
 - **Git**: who changed the current line and when, at the end of it.
+- **Privacy**: no telemetry.
 - **Go**: gopls and golangci-lint, with the linter's remarks in the code.
 - **Languages**: Go templates, Vue, Svelte, Kotlin, Java, Ruby, Docker,
   SQL and a few more.
