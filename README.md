@@ -28,7 +28,7 @@ yours, so keep a copy first.
 
 | Folder | Program | Goes to |
 |---|---|---|
-| [`zed`](zed) | [Zed](https://zed.dev), dressed as a JetBrains IDE | `~/.config/zed/` |
+| [`zed`](zed) | [Zed](https://zed.dev), dressed as a JetBrains IDE | see [below](#zed) |
 | [`iterm2`](iterm2) | [iTerm2](https://iterm2.com): profiles and window look | see [below](#iterm2) |
 | [`zsh`](zsh) | zsh with [Oh My Zsh](https://ohmyz.sh) and a prompt of its own | `~/` |
 
@@ -56,10 +56,10 @@ Zed installs the extensions by itself on the next start, and the fonts
 (Menlo and the system one) come with macOS. The one thing to install by
 hand is [golangci-lint](https://golangci-lint.run), version 2, for Go.
 
-The project tabs need one macOS setting, then a restart of Zed:
-
 ```sh
-defaults write dev.zed.Zed AppleWindowTabbingMode -string always
+mkdir -p ~/.config/zed
+cp zed/settings.json zed/keymap.json ~/.config/zed/
+./zed/defaults.sh   # project tabs, a macOS setting; then restart Zed
 ```
 
 ## iTerm2
