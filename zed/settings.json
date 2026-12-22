@@ -165,6 +165,8 @@
   "reveal_if_open": true,
   // Close the tabs of files deleted on disk.
   "close_on_file_delete": true,
+  // Cmd and scroll change the font size.
+  "mouse_wheel_zoom": true,
   // Search ignores case until the query has a capital letter.
   "use_smartcase_search": true,
   // Dim the panes without focus.
