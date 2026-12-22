@@ -134,6 +134,17 @@
   "sticky_scroll": {
     "enabled": true,
   },
+  // Bracket pairs and indent guides coloured by depth.
+  "colorize_brackets": true,
+  "indent_guides": {
+    "enabled": true,
+    "coloring": "indent_aware",
+    "active_line_width": 2,
+  },
+  // Highlighting from the language server on top of the syntax one.
+  "semantic_tokens": "combined",
+  // Language server actions above the code (run test, go generate, ...).
+  "code_lens": "on",
   "inlay_hints": {
     "enabled": true,
     "show_type_hints": false,

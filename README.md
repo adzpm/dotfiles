@@ -38,6 +38,8 @@ yours, so keep a copy first.
   with the system.
 - **Habits**: the JetBrains keymap, panels where IntelliJ keeps them,
   autosave when the focus leaves the file.
+- **Reading**: brackets and indents coloured by depth, highlighting from
+  the language server, its actions above the code.
 - **Git**: who changed the current line and when, at the end of it.
 - **Go**: gopls and golangci-lint, with the linter's remarks in the code.
 - **Languages**: Go templates, Vue, Svelte, Kotlin, Java, Ruby, Docker,
