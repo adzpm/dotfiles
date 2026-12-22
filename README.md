@@ -42,6 +42,8 @@ yours, so keep a copy first.
   the language server, its actions above the code.
 - **Hints**: call parameters while typing, errors at the end of the
   line, the next keys of a shortcut.
+- **Navigation**: usages in a list with a filter, one tab per file, no
+  tabs of deleted files.
 - **Git**: who changed the current line and when, at the end of it.
 - **Privacy**: no telemetry, and the AI features are off.
 - **Go**: gopls and golangci-lint, with the linter's remarks in the code.

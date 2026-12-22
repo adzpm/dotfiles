@@ -155,6 +155,18 @@
       "max_severity": "error",
     },
   },
+  // A coloured letter for the kind of each completion: function, field, type.
+  "completion_menu_item_kind": "symbol",
+  // Usages and implementations in a list with a filter, as Show Usages in GoLand.
+  "lsp_results_location": "picker",
+  // Go to a file that is already open in another pane instead of opening it twice.
+  "reveal_if_open": true,
+  // Close the tabs of files deleted on disk.
+  "close_on_file_delete": true,
+  // The cursor glides instead of jumping.
+  "cursor_animation": {
+    "enabled": true,
+  },
   // Search ignores case until the query has a capital letter.
   "use_smartcase_search": true,
   // Dim the panes without focus.
