@@ -30,7 +30,7 @@ yours, so keep a copy first.
 |---|---|---|
 | [`zed`](zed) | [Zed](https://zed.dev), dressed as a JetBrains IDE | see [below](#zed) |
 | [`iterm2`](iterm2) | [iTerm2](https://iterm2.com): profiles and window look | see [below](#iterm2) |
-| [`zsh`](zsh) | zsh with [Oh My Zsh](https://ohmyz.sh) and a prompt of its own | `~/` |
+| [`zsh`](zsh) | zsh without a framework, and a prompt of its own | `~/` |
 
 ## Zed
 
@@ -88,8 +88,7 @@ have yours.
 The prompt is one lean line written in `.zshrc`, with no theme to install:
 the path, the state of git, an arrow that turns red after an error, and
 the time of a command longer than three seconds. Its colours are those of
-the terminal theme. Oh My Zsh brings the git aliases, suggestions from the
-history and syntax colours.
+the terminal theme.
 
 ```
 ~/projects/broom main >1 +2 !1 ?3 >
@@ -97,11 +96,27 @@ history and syntax colours.
 
 That is one commit to push, two staged files, one changed and three new.
 
+The rest is plain zsh too, with no Oh My Zsh:
+
+- **History**: shared by all tabs; Up finds the commands that start with
+  what is already typed.
+- **Completion**: a menu to walk with the arrows, any letter case.
+- **Folders**: a path alone is enough to go there, `-` goes back.
+- **Tab title**: the folder, or the command while it runs.
+- **Plugins**: suggestions from the history and syntax colours, from
+  [Homebrew](https://brew.sh).
+
 ```sh
-# after Oh My Zsh itself
-git clone https://github.com/zsh-users/zsh-autosuggestions ~/.oh-my-zsh/custom/plugins/zsh-autosuggestions
-git clone https://github.com/zsh-users/zsh-syntax-highlighting ~/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting
+brew install zsh-autosuggestions zsh-syntax-highlighting
 cp zsh/.zshrc zsh/.zshenv zsh/.zprofile ~/
+```
+
+Completions that Homebrew does not install go to a folder of their own:
+
+```sh
+mkdir -p ~/.local/share/zsh/completions
+docker completion zsh > ~/.local/share/zsh/completions/_docker
+kubectl completion zsh > ~/.local/share/zsh/completions/_kubectl
 ```
 
 Some lines are about this Mac only: the Android SDK, Flutter, Go,
