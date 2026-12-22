@@ -57,7 +57,7 @@
   "base_keymap": "JetBrains",
 
   // ── Panel layout as in JetBrains ──
-  // Left: Project, Commit (Git), Structure. Right: AI Assistant. Bottom: Terminal, Debug.
+  // Left: Project, Commit (Git), Structure. Bottom: Terminal, Debug.
   "project_panel": {
     "dock": "left",
     "starts_open": true,
@@ -191,6 +191,9 @@
   "autosave": "on_focus_change",
   // Format every language on save.
   "format_on_save": "on",
+
+  // ── No AI: agent panel, threads, edit predictions ──
+  "disable_ai": true,
 
   // ── No telemetry ──
   "telemetry": {

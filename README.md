@@ -43,7 +43,7 @@ yours, so keep a copy first.
 - **Hints**: call parameters while typing, errors at the end of the
   line, the next keys of a shortcut.
 - **Git**: who changed the current line and when, at the end of it.
-- **Privacy**: no telemetry.
+- **Privacy**: no telemetry, and the AI features are off.
 - **Go**: gopls and golangci-lint, with the linter's remarks in the code.
 - **Languages**: Go templates, Vue, Svelte, Kotlin, Java, Ruby, Docker,
   SQL and a few more.
