@@ -144,6 +144,8 @@
   },
   // Highlighting from the language server on top of the syntax one.
   "semantic_tokens": "combined",
+  // Folding from the language server too: import blocks, comments.
+  "document_folding_ranges": "on",
   // Language server actions above the code (run test, go generate, ...).
   "code_lens": "on",
   // Call parameters while typing, as Parameter Info in GoLand.
