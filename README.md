@@ -6,10 +6,10 @@
     <img src=".github/assets/banner-light.svg" width="830" alt="dotfiles: The personal configs I use every day">
   </picture>
   <br>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/adzpm/dotfiles?color=EEEEFB&amp;label=license&amp;labelColor=1A1AC8&amp;style=flat-square" alt="License"></a>
-  <a href="zed"><img src="https://img.shields.io/badge/editor-Zed-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="editor: Zed"></a>
-  <a href="iterm2"><img src="https://img.shields.io/badge/terminal-iTerm2-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="terminal: iTerm2"></a>
-  <a href="zsh"><img src="https://img.shields.io/badge/shell-zsh-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="shell: zsh"></a>
+  <a href="zed"><img src="https://img.shields.io/badge/Zed-BE185D?style=flat" alt="Zed"></a>
+  <a href="iterm2"><img src="https://img.shields.io/badge/iTerm2-BE185D?style=flat" alt="iTerm2"></a>
+  <a href="zsh"><img src="https://img.shields.io/badge/zsh-BE185D?style=flat" alt="zsh"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/adzpm/dotfiles?color=EEEEFB&amp;label=license&amp;labelColor=1A1AC8&amp;style=flat" alt="License"></a>
 </p>
 
 These are my personal configs, the ones I use every day on my Mac. One
@@ -132,4 +132,4 @@ Questions and better ideas go to the
 
 ---
 
-<a href="https://adz.pm"><img src=".github/assets/footer.svg" alt="adzpm · adz.pm"></a>
+[adz.pm](https://adz.pm)
