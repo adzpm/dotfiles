@@ -41,6 +41,27 @@
     "light": "JetBrains Islands Light",
     "dark": "JetBrains Islands Dark",
   },
+  // The terminal takes the colours of the code, the same 16 as in iTerm2.
+  "theme_overrides": {
+    "JetBrains Islands Dark": {
+      "terminal.ansi.black": "#191a1c",
+      "terminal.ansi.red": "#f75464",
+      "terminal.ansi.green": "#6aab73",
+      "terminal.ansi.yellow": "#cf8e6d",
+      "terminal.ansi.blue": "#56a8f5",
+      "terminal.ansi.magenta": "#c77dbb",
+      "terminal.ansi.cyan": "#2aacb8",
+      "terminal.ansi.white": "#bcbec4",
+      "terminal.ansi.bright_black": "#7a7e85",
+      "terminal.ansi.bright_red": "#f57e84",
+      "terminal.ansi.bright_green": "#6db083",
+      "terminal.ansi.bright_yellow": "#f0ac81",
+      "terminal.ansi.bright_blue": "#548af7",
+      "terminal.ansi.bright_magenta": "#b189f5",
+      "terminal.ansi.bright_cyan": "#16baac",
+      "terminal.ansi.bright_white": "#ffffff",
+    },
+  },
   "icon_theme": {
     "mode": "system",
     "light": "JetBrains New UI Icons (Light)",
@@ -91,6 +112,12 @@
     "flexible": true,
     "shell": "system",
     "dock": "bottom",
+    // The same as in iTerm2: line height, colours as they are, copying what is
+    // selected, 50,000 lines of history.
+    "line_height": { "custom": 1.2 },
+    "minimum_contrast": 0,
+    "copy_on_select": true,
+    "max_scroll_history_lines": 50000,
   },
   "debugger": {
     "dock": "bottom",

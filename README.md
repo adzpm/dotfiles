@@ -64,10 +64,10 @@ cp zed/settings.json zed/keymap.json ~/.config/zed/
 
 - **Window**: a regular title bar to drag it by, tabs on the left.
 - **Colours**: JetBrains Islands Dark, the dark theme of Zed, day and
-  night.
+  night. The terminal inside Zed uses the same 16 colours.
 - **Profile**: 50,000 lines of scrollback, Option and Command with the
   arrows move by word and line.
-- **Font**: Menlo, which comes with macOS.
+- **Font**: Menlo 15, as in Zed.
 - **Bell**: a flash, no sound.
 - **Hotkey window**: a second profile that drops down on a double tap of
   a modifier key.
