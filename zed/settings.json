@@ -112,11 +112,11 @@
     "flexible": true,
     "shell": "system",
     "dock": "bottom",
-    // The same as in iTerm2: line height, colours as they are, copying what is
-    // selected, 50,000 lines of history.
+    // The same as in iTerm2: line height, colours as they are, 50,000 lines
+    // of history, copying only with Cmd+C.
     "line_height": { "custom": 1.2 },
     "minimum_contrast": 0,
-    "copy_on_select": true,
+    "copy_on_select": false,
     "max_scroll_history_lines": 50000,
   },
   "debugger": {

@@ -14,5 +14,8 @@ defaults write "$app" TabViewType -int 2
 # Keep the tab bar in full screen.
 defaults write "$app" ShowFullScreenTabBar -bool true
 
+# Copy only with Cmd+C, not on selection.
+defaults write "$app" CopySelection -bool false
+
 # Open new windows with the profile from profiles.json.
 defaults write "$app" "Default Bookmark Guid" -string DF22EB32-0945-46A0-A04C-69EB6A5E5CB9
