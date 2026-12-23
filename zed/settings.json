@@ -27,7 +27,6 @@
     "git-firefly": true,
     "sql": true,
     // Tools: Go linter, spell checker, Emmet, TODO, Markdown, .http, Mermaid
-    "golangci-lint": true,
     "codebook": true,
     "emmet": true,
     "todo-highlight-language-server": true,
@@ -229,26 +228,5 @@
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
-  },
-
-  // ── Go: gopls + golangci-lint (linter remarks in the code, as in GoLand) ──
-  "lsp": {
-    "golangci-lint": {
-      "initialization_options": {
-        "command": [
-          "golangci-lint",
-          "run",
-          "--output.json.path",
-          "stdout",
-          "--show-stats=false",
-          "--output.text.path=",
-        ],
-      },
-    },
-  },
-  "languages": {
-    "Go": {
-      "language_servers": ["gopls", "golangci-lint", "..."],
-    },
   },
 }

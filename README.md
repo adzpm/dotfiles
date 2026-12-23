@@ -48,13 +48,11 @@ yours, so keep a copy first.
 - **Markdown**: a preview beside the text (Cmd+Shift+V).
 - **Git**: who changed the current line and when, at the end of it.
 - **Privacy**: no telemetry, and the AI features are off.
-- **Go**: gopls and golangci-lint, with the linter's remarks in the code.
-- **Languages**: Go templates, Vue, Svelte, Kotlin, Java, Ruby, Docker,
+- **Languages**: Go with its templates, Vue, Svelte, Kotlin, Java, Ruby, Docker,
   SQL and a few more.
 
 Zed installs the extensions by itself on the next start, and the fonts
-(Menlo and the system one) come with macOS. The one thing to install by
-hand is [golangci-lint](https://golangci-lint.run), version 2, for Go.
+(Menlo and the system one) come with macOS.
 
 ```sh
 mkdir -p ~/.config/zed
