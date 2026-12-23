@@ -151,13 +151,8 @@ export KUBECONFIG=$HOME/.kube/config:$HOME/.kube/vps-k3s.yaml
 
 export PATH="$PATH:$(go env GOBIN)"
 
-
 # edgeemu shell completion
 command -v edgeemu >/dev/null && command -v compdef >/dev/null && source <(edgeemu completion zsh)
-
-
-# Added by Antigravity CLI installer
-export PATH="/Users/adzpm/.local/bin:$PATH"
 
 # Suggestions from the history and syntax colours, both from Homebrew.
 # Keep them last: they wrap the keys set above.
